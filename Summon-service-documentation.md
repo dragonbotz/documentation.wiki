@@ -8,4 +8,4 @@ As we can see in the above image, the Discord client makes an HTTP request to th
 
 ## Sequence
 Here is the sequence diagram of the above usecase diagram:
-
+![Sequence diagram](https://i.imgur.com/pl94Ejb.png)
